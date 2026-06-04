@@ -1,0 +1,10 @@
+# wildcard edges (original labels): u v color
+BNA JFK DL
+BNA MDW WN
+CVG JFK US
+CVG MIA US
+DFW HOU US
+DFW MKE AA
+HOU OAK WN
+IAH MIA US
+MEM ORD US

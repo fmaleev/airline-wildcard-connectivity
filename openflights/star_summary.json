@@ -1,0 +1,18 @@
+{
+  "input": "star_world.edges",
+  "n_vertices": 80,
+  "n_edges": 576,
+  "n_colors": 5,
+  "forced_wildcards": 0,
+  "wildcard_number": 57,
+  "objective_bound": 57.0,
+  "mip_gap": 0.0,
+  "proven_optimal": true,
+  "feasibility_check": "pass",
+  "decomposed": true,
+  "solve_seconds": 3.378,
+  "lazy_cuts": 1260,
+  "fractional_cuts": 86,
+  "heuristic_injected": 11,
+  "solution_file": "star_solution.txt"
+}

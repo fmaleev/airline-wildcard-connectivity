@@ -1,0 +1,24 @@
+# Raw OpenFlights data — regenerate with openflights/download.sh (ODbL)
+*.dat
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Gurobi license & solver artifacts — never commit
+*.lic
+gurobi.lic
+*.sol
+*.mst
+
+# sweep scratch / cluster outputs
+openflights/_sw_*
+openflights/results/
+sweep_*.out
+*.grb.log
+
+# default run outputs (the named OpenFlights outputs ARE committed)
+/solution.txt
+/summary.json
+.DS_Store

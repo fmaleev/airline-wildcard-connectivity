@@ -1,0 +1,5 @@
+gurobipy>=11.0      # MIP engine; needs a license (WLS env vars or gurobi.lic)
+scipy>=1.10         # fast compiled max-flow for fractional cuts
+numpy>=1.23
+networkx>=3.0       # fallback max-flow (Gomory–Hu) for fractional cuts
+matplotlib>=3.5     # figures (scaling.png, us_map.png)

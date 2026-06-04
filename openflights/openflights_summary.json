@@ -1,0 +1,18 @@
+{
+  "input": "openflights_us.edges",
+  "n_vertices": 50,
+  "n_edges": 1256,
+  "n_colors": 5,
+  "forced_wildcards": 0,
+  "wildcard_number": 9,
+  "objective_bound": 9.0,
+  "mip_gap": 0.0,
+  "proven_optimal": true,
+  "feasibility_check": "pass",
+  "decomposed": true,
+  "solve_seconds": 0.787,
+  "lazy_cuts": 39,
+  "fractional_cuts": 0,
+  "heuristic_injected": 2,
+  "solution_file": "openflights_solution.txt"
+}
