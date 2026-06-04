@@ -1,0 +1,7 @@
+scope,label,hubs,edges,wildcard,baseline,proven,saving,carriers
+us,"US domestic
+(competing)",80,1665,23,34,1,32.4,AA; DL; UA; US; WN
+star,"Star
+Alliance",80,576,57,172,1,66.9,CA; LH; SK; TK; UA
+oneworld,oneworld,80,539,69,216,0,68.1,AA; AB; BA; QR; S7
+skyteam,SkyTeam,80,897,68,206,0,67.0,AF; CZ; DL; MU; SU

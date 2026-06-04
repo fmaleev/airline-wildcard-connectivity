@@ -16,6 +16,15 @@ STAR_ALLIANCE = {
     "MS", "ET", "BR", "LO", "LH", "SK", "ZH", "SQ", "SA", "LX", "TP", "TG",
     "TK", "UA",
 }
+ONEWORLD = {
+    "AA", "BA", "CX", "AY", "IB", "JL", "LA", "MH", "QF", "QR", "RJ", "S7",
+    "UL", "AB",
+}
+SKYTEAM = {
+    "SU", "AR", "AM", "UX", "AF", "AZ", "CI", "MU", "CZ", "OK", "DL", "GA",
+    "KQ", "KL", "KE", "ME", "SV", "RO", "VN", "MF",
+}
+ALLIANCES = {"star": STAR_ALLIANCE, "oneworld": ONEWORLD, "skyteam": SKYTEAM}
 
 
 def airport_meta(data_dir="."):
@@ -46,8 +55,8 @@ def _routes(scope, meta, data_dir="."):
         airline, src, dst, codeshare, stops = r[0], r[2], r[4], r[6], r[7]
         if codeshare == "Y" or stops != "0" or src not in meta or dst not in meta or src == dst:
             continue
-        if scope == "star":
-            if airline not in STAR_ALLIANCE:
+        if scope in ALLIANCES:
+            if airline not in ALLIANCES[scope]:
                 continue
         elif scope == "us":
             if not (meta[src]["country"] == "United States"
@@ -107,7 +116,8 @@ def write_edges(edges, path):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--scope", choices=("us", "star"), default="star")
+    ap.add_argument("--scope", choices=("us", "star", "oneworld", "skyteam"),
+                    default="star")
     ap.add_argument("--airlines", type=int, default=5)
     ap.add_argument("--airports", type=int, default=80)
     ap.add_argument("--out", default="instance.edges")

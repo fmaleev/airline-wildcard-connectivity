@@ -45,6 +45,30 @@ others don't:
 
 ![US route map with the 9 universal routes](openflights/us_map.png)
 
+## Competition vs. alliances
+
+Holding the setup fixed (top-5 carriers, 80 hubs), integration cost differs
+sharply by market structure:
+
+| Network | Shared optimum | Sum-of-individual | Saving |
+|---|---:|---:|---:|
+| **US domestic** (competing) | **23** | 34 | 32% |
+| **Star Alliance** | 57 | 172 | 67% |
+| **oneworld** | 69\* | 216 | 68% |
+| **SkyTeam** | 68\* | 206 | 67% |
+
+![Alliance comparison](openflights/alliance_compare.png)
+
+**Competition produces redundancy; alliances produce specialization.** Competing
+US carriers overlap heavily, so their *individual* networks already nearly span
+the hubs (baseline just 34) and little augmentation is needed at all. Alliance
+carriers are regionally siloed (Asia / Europe / Americas), so each needs many
+links alone (baseline 170–220) — but because a universal route serves all of
+them, **~⅔ of that cost is recovered by sharing.**
+
+<sub>US and Star are proven optimal; \*oneworld/SkyTeam are best incumbents at a
+150 s cap — the cluster array (`sweep_array.slurm`) proves them.</sub>
+
 ---
 
 ## Reproduce
@@ -61,11 +85,18 @@ python airnet.py --scope star --airlines 5 --airports 80 --out star.edges
 python ../wildcard_solver.py --input us.edges --frac-cuts --heuristic \
     --output us_solution.txt --summary us_summary.json
 
-# scaling sweep + figure, and the poster map
-python sweep.py          # -> results.csv
-python plot_scaling.py   # -> scaling.png
-python map_us.py         # -> us_map.png
-python interpret_star.py # why 57? per-carrier reach + wildcard breakdown
+# scaling sweep + figure, the poster map, and the alliance comparison
+python sweep.py            # -> results.csv
+python plot_scaling.py     # -> scaling.png
+python map_us.py           # -> us_map.png
+python compare_alliances.py  # US vs Star/oneworld/SkyTeam -> alliance_compare.png
+python interpret_star.py   # why 57? per-carrier reach + wildcard breakdown
+```
+
+…or reproduce everything in one go (set `PY` to a Python with gurobipy):
+
+```bash
+cd openflights && PY=/usr/local/bin/python3 bash run_all.sh
 ```
 
 ### Big sweep on a cluster (SLURM)
@@ -82,13 +113,15 @@ own cores and they fan out across nodes.
 ```
 wildcard_solver.py          exact branch-and-cut solver (the engine)
 openflights/
-  airnet.py                 parameterized instance builder (us / star, any size)
+  airnet.py                 parameterized builder (us / star / oneworld / skyteam)
   build_openflights.py      US-domestic instance (standalone)
   build_star.py             Star Alliance worldwide instance (standalone)
   sweep.py                  local scaling sweep -> results.csv
   sweep_one.py + sweep_array.slurm + aggregate.py   cluster array sweep
+  compare_alliances.py      US vs alliances -> alliance_compare.png
   plot_scaling.py           scaling + value-of-sharing figure -> scaling.png
   map_us.py                 poster route map -> us_map.png
+  run_all.sh                one-command end-to-end reproducer
   interpret.py / interpret_star.py   solution analysis
   results.csv, *.edges, *_solution.txt, *_summary.json, *.png   example outputs
   download.sh               fetch the raw data
