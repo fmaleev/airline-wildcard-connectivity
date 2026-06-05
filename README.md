@@ -66,8 +66,9 @@ carriers are regionally siloed (Asia / Europe / Americas), so each needs many
 links alone (baseline 170–220) — but because a universal route serves all of
 them, **~⅔ of that cost is recovered by sharing.**
 
-<sub>US and Star are proven optimal; \*oneworld/SkyTeam are best incumbents at a
-150 s cap — the cluster array (`sweep_array.slurm`) proves them.</sub>
+<sub>US and Star are proven optimal; \*oneworld/SkyTeam are best incumbents — at a
+longer 300 s limit oneworld tightens to **68** (gap 1.5%, bound 67) and SkyTeam's
+bound reaches 63 (gap 7.4%); the cluster array (`sweep_array.slurm`) closes them.</sub>
 
 ## Where integration is hardest — critical airports
 
@@ -127,6 +128,19 @@ with a complementary major carrier collapses that requirement (SAS+Air China:
 exactly: **merging SAS + Air China cuts Star from 57 to 47 universal routes
 (−18%)** — one strategic partnership materially eases integration.
 
+## It's the clustering, not the size
+
+Is the cost inherent to a 5-carrier / 80-hub network, or specific to *how*
+carriers cluster? Holding the route network fixed and randomly reassigning which
+carrier flies each route (preserving each carrier's route count):
+
+![Null model](openflights/null_model.png)
+
+The real Star Alliance needs **57** universal routes; randomly-assigned carriers
+need only **38 ± 2.4**. Regional clustering makes integration **+49% harder
+(z = +7.7σ)** — the cost is driven by carriers' geographic specialization, not by
+the network's size or density.
+
 ---
 
 ## Reproduce
@@ -181,6 +195,7 @@ openflights/
   criticality_drivers.py    why critical? coverage vs size -> criticality_drivers.png
   distance_analysis.py      cost-aware: fewest routes vs cheapest -> distance_tradeoff.png
   carrier_leverage.py       carrier leverage + best merger -> carrier_leverage.png
+  null_model.py             clustering vs random null model -> null_model.png
   plot_scaling.py           scaling + value-of-sharing figure -> scaling.png
   map_us.py                 poster route map -> us_map.png
   run_all.sh                one-command end-to-end reproducer

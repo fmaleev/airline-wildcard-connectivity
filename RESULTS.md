@@ -21,6 +21,8 @@ global alliance networks and find:
    *coverage*, not size.
 4. **Fewest routes ≠ cheapest.** Minimizing distance instead of count cuts total
    route length by 60%.
+5. **It's the clustering, not the size.** The real alliance needs ~49% more routes
+   (z = +7.7σ) than a random carrier assignment of the same network.
 
 ## 1. Problem and model
 
@@ -90,17 +92,26 @@ codeshare/merger with a complementary major carrier collapses that requirement
 universal routes (−18%)** — a single strategic partnership materially eases
 integration.
 
+### 3.7 Clustering vs. a null model (`null_model.png`)
+Holding the route network fixed and randomly reassigning which carrier flies each
+route (preserving per-carrier counts), the Star Alliance needs only **38 ± 2.4**
+universal routes — versus **57** for the real alliance. Regional clustering raises
+the integration cost by **+49% (z = +7.7σ over 12 randomizations)**: the cost is
+driven by carriers' geographic specialization, not network size or density.
+
 ## 4. Limitations
 
 - OpenFlights is a single **pre-2015** snapshot (US Airways / SAS-as-Star era).
 - "Span all hubs for every carrier" is a strong requirement; per-carrier terminal
   (Steiner) sets are a natural extension.
-- Some large instances are reported as strong best-incumbent upper bounds where
-  noted; the cluster array (`sweep_array.slurm`) proves them.
+- oneworld/SkyTeam (80 hubs) are strong best-incumbents — at a 300 s cap oneworld
+  is within **1.5%** (68, bound 67) and SkyTeam within **7.4%** (68, bound 63);
+  the cluster array (`sweep_array.slurm`) closes them. min-distance is a valid
+  upper bound.
 
 ## 5. Reproducibility
 
 `pip install -r requirements.txt`, then `cd openflights && PY=python3 bash
 run_all.sh` (plus `critical_airports.py`, `criticality_drivers.py`,
-`distance_analysis.py`, `carrier_leverage.py`). Raw data via
+`distance_analysis.py`, `carrier_leverage.py`, `null_model.py`). Raw data via
 `openflights/download.sh`.
