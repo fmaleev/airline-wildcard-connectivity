@@ -113,6 +113,20 @@ just 5 more routes.** A cost-conscious planner should optimize distance, not
 count. (Same connectivity engine, distance objective; min-distance is a strong
 best-incumbent upper bound.)
 
+## Carrier leverage — one merger moves the needle
+
+Each alliance's cost is driven by a single **regionally-concentrated carrier**
+(red below) — the one most fragmented over the global hub set:
+
+![Carrier leverage](openflights/carrier_leverage.png)
+
+The drivers are **SAS** (Star), **S7 Airlines** (oneworld), and **Aeroflot**
+(SkyTeam) — each needs 44–64 self-connect links alone. A deep codeshare/merger
+with a complementary major carrier collapses that requirement (SAS+Air China:
+44→9, S7+British Airways: 64→19, Aeroflot+China Eastern: 61→16). Confirmed
+exactly: **merging SAS + Air China cuts Star from 57 to 47 universal routes
+(−18%)** — one strategic partnership materially eases integration.
+
 ---
 
 ## Reproduce
@@ -166,6 +180,7 @@ openflights/
   critical_airports.py      ensemble -> integration-critical airports + critical_map.png
   criticality_drivers.py    why critical? coverage vs size -> criticality_drivers.png
   distance_analysis.py      cost-aware: fewest routes vs cheapest -> distance_tradeoff.png
+  carrier_leverage.py       carrier leverage + best merger -> carrier_leverage.png
   plot_scaling.py           scaling + value-of-sharing figure -> scaling.png
   map_us.py                 poster route map -> us_map.png
   run_all.sh                one-command end-to-end reproducer
