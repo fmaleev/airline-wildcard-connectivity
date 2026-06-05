@@ -4,6 +4,8 @@
 An exact (Gurobi branch-and-cut) study of the *Wildcard Connectivity Problem* on
 real airline data from OpenFlights.
 
+📄 **[One-page research poster (PDF)](openflights/poster.pdf)**  ·  full writeup in [`RESULTS.md`](RESULTS.md)
+
 ![Scaling and value-of-sharing](openflights/scaling.png)
 
 ---
@@ -196,6 +198,7 @@ openflights/
   distance_analysis.py      cost-aware: fewest routes vs cheapest -> distance_tradeoff.png
   carrier_leverage.py       carrier leverage + best merger -> carrier_leverage.png
   null_model.py             clustering vs random null model -> null_model.png
+  poster.py                 conference poster from all figures -> poster.pdf
   plot_scaling.py           scaling + value-of-sharing figure -> scaling.png
   map_us.py                 poster route map -> us_map.png
   run_all.sh                one-command end-to-end reproducer
