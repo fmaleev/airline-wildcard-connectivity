@@ -1,0 +1,223 @@
+rank,iata,city,country,needed_in_n,present_in_n,ratio,instances_total
+1,BOS,Boston,United States,14,14,1.0,15
+2,PEK,Beijing,China,13,15,0.87,15
+3,LAX,Los Angeles,United States,12,15,0.8,15
+4,SFO,San Francisco,United States,12,12,1.0,15
+5,ORD,Chicago,United States,12,12,1.0,15
+6,MCO,Orlando,United States,12,12,1.0,15
+7,CUN,Cancun,Mexico,12,12,1.0,15
+8,SEA,Seattle,United States,12,12,1.0,15
+9,JFK,New York,United States,12,12,1.0,15
+10,MEX,Mexico City,Mexico,11,11,1.0,15
+11,LAS,Las Vegas,United States,11,11,1.0,15
+12,NRT,Tokyo,Japan,10,15,0.67,15
+13,FRA,Frankfurt,Germany,10,12,0.83,15
+14,HNL,Honolulu,United States,10,10,1.0,15
+15,CAN,Guangzhou,China,10,10,1.0,15
+16,DLC,Dalian,China,10,10,1.0,15
+17,HGH,Hangzhou,China,10,10,1.0,15
+18,NKG,Nanjing,China,10,10,1.0,15
+19,CKG,Chongqing,China,10,10,1.0,15
+20,DUS,Duesseldorf,Germany,10,10,1.0,15
+21,TXL,Berlin,Germany,10,10,1.0,15
+22,XIY,Xi'an,China,10,10,1.0,15
+23,KMG,Kunming,China,10,10,1.0,15
+24,SZX,Shenzhen,China,10,10,1.0,15
+25,CTU,Chengdu,China,10,10,1.0,15
+26,IAD,Washington,United States,10,10,1.0,15
+27,LED,St. Petersburg,Russia,10,10,1.0,15
+28,CDG,Paris,France,9,14,0.64,15
+29,HKG,Hong Kong,Hong Kong,9,12,0.75,15
+30,IAH,Houston,United States,9,9,1.0,15
+31,WUH,Wuhan,China,9,9,1.0,15
+32,XMN,Xiamen,China,9,9,1.0,15
+33,ZRH,Zurich,Switzerland,9,9,1.0,15
+34,CGO,Zhengzhou,China,9,9,1.0,15
+35,HAM,Hamburg,Germany,9,9,1.0,15
+36,MIA,Miami,United States,9,9,1.0,15
+37,LGA,New York,United States,9,9,1.0,15
+38,FCO,Rome,Italy,8,12,0.67,15
+39,PVG,Shanghai,China,8,10,0.8,15
+40,EWR,Newark,United States,8,8,1.0,15
+41,DEN,Denver,United States,8,8,1.0,15
+42,TSN,Tianjin,China,8,8,1.0,15
+43,WNZ,Wenzhou,China,8,8,1.0,15
+44,GRU,Sao Paulo,Brazil,8,8,1.0,15
+45,TPE,Taipei,Taiwan,8,8,1.0,15
+46,SHA,Shanghai,China,8,8,1.0,15
+47,NNG,Nanning,China,8,8,1.0,15
+48,SHE,Shenyang,China,8,8,1.0,15
+49,KWE,Guiyang,China,8,8,1.0,15
+50,URC,Urumqi,China,8,8,1.0,15
+51,VIE,Vienna,Austria,8,8,1.0,15
+52,DFW,Dallas-Fort Worth,United States,8,8,1.0,15
+53,ICN,Seoul,South Korea,7,10,0.7,15
+54,BKK,Bangkok,Thailand,7,10,0.7,15
+55,IST,Istanbul,Turkey,7,7,1.0,15
+56,SAW,Istanbul,Turkey,7,7,1.0,15
+57,HET,Hohhot,China,7,7,1.0,15
+58,AGP,Malaga,Spain,7,7,1.0,15
+59,SIN,Singapore,Singapore,7,7,1.0,15
+60,TYN,Taiyuan,China,7,7,1.0,15
+61,PHX,Phoenix,United States,7,7,1.0,15
+62,AYT,Antalya,Turkey,7,7,1.0,15
+63,TAO,Qingdao,China,7,7,1.0,15
+64,HRB,Harbin,China,7,7,1.0,15
+65,LHR,London,United Kingdom,6,13,0.46,15
+66,MUC,Munich,Germany,6,10,0.6,15
+67,AMS,Amsterdam,Netherlands,6,8,0.75,15
+68,CPH,Copenhagen,Denmark,6,6,1.0,15
+69,HEL,Helsinki,Finland,6,6,1.0,15
+70,YVR,Vancouver,Canada,6,6,1.0,15
+71,KIX,Osaka,Japan,6,6,1.0,15
+72,AUS,Austin,United States,6,6,1.0,15
+73,WUX,Wuxi,China,6,6,1.0,15
+74,HAK,Haikou,China,6,6,1.0,15
+75,TPA,Tampa,United States,6,6,1.0,15
+76,SAN,San Diego,United States,6,6,1.0,15
+77,PMI,Palma de Mallorca,Spain,6,6,1.0,15
+78,KWL,Guilin,China,6,6,1.0,15
+79,PHL,Philadelphia,United States,6,6,1.0,15
+80,RDU,Raleigh-durham,United States,6,6,1.0,15
+81,MSP,Minneapolis,United States,6,6,1.0,15
+82,DTW,Detroit,United States,6,6,1.0,15
+83,ATL,Atlanta,United States,6,6,1.0,15
+84,BCN,Barcelona,Spain,5,8,0.62,15
+85,CLE,Cleveland,United States,5,5,1.0,15
+86,BRU,Brussels,Belgium,5,5,1.0,15
+87,GUM,Agana,Guam,5,5,1.0,15
+88,MFM,Macau,Macau,5,5,1.0,15
+89,OSL,Oslo,Norway,5,5,1.0,15
+90,MAN,Manchester,United Kingdom,5,5,1.0,15
+91,NCE,Nice,France,5,5,1.0,15
+92,FLL,Fort Lauderdale,United States,5,5,1.0,15
+93,CGQ,Changchun,China,5,5,1.0,15
+94,ALC,Alicante,Spain,5,5,1.0,15
+95,HFE,Hefei,China,5,5,1.0,15
+96,ZUH,Zhuhai,China,5,5,1.0,15
+97,DCA,Washington,United States,5,5,1.0,15
+98,LGW,London,United Kingdom,5,5,1.0,15
+99,CLT,Charlotte,United States,5,5,1.0,15
+100,NUE,Nuernberg,Germany,5,5,1.0,15
+101,DME,Moscow,Russia,5,5,1.0,15
+102,IBZ,Ibiza,Spain,5,5,1.0,15
+103,OVB,Novosibirsk,Russia,5,5,1.0,15
+104,TFS,Tenerife,Spain,5,5,1.0,15
+105,SJU,San Juan,Puerto Rico,5,5,1.0,15
+106,KUL,Kuala Lumpur,Malaysia,5,5,1.0,15
+107,DOH,Doha,Qatar,5,5,1.0,15
+108,STR,Stuttgart,Germany,5,5,1.0,15
+109,CGN,Cologne,Germany,5,5,1.0,15
+110,HER,Heraklion,Greece,5,5,1.0,15
+111,VVO,Vladivostok,Russia,5,5,1.0,15
+112,KHV,Khabarovsk,Russia,5,5,1.0,15
+113,SLC,Salt Lake City,United States,5,5,1.0,15
+114,CSX,Changcha,China,5,5,1.0,15
+115,KHN,Nanchang,China,5,5,1.0,15
+116,NGB,Ninbo,China,5,5,1.0,15
+117,SVG,Stavanger,Norway,4,4,1.0,15
+118,GOT,Gothenborg,Sweden,4,4,1.0,15
+119,YCU,Yuncheng,China,4,4,1.0,15
+120,DUB,Dublin,Ireland,4,4,1.0,15
+121,TLV,Tel-aviv,Israel,4,4,1.0,15
+122,BWI,Baltimore,United States,4,4,1.0,15
+123,YNT,Yantai,China,4,4,1.0,15
+124,PDX,Portland,United States,4,4,1.0,15
+125,PIT,Pittsburgh,United States,4,4,1.0,15
+126,YYC,Calgary,Canada,4,4,1.0,15
+127,LEJ,Leipzig,Germany,4,4,1.0,15
+128,ACE,Arrecife,Spain,4,4,1.0,15
+129,SKG,Thessaloniki,Greece,4,4,1.0,15
+130,OLB,Olbia,Italy,4,4,1.0,15
+131,FUE,Fuerteventura,Spain,4,4,1.0,15
+132,LPA,Gran Canaria,Spain,4,4,1.0,15
+133,SZG,Salzburg,Austria,4,4,1.0,15
+134,DRS,Dresden,Germany,4,4,1.0,15
+135,VCE,Venice,Italy,4,4,1.0,15
+136,PUJ,Punta Cana,Dominican Republic,4,4,1.0,15
+137,TNA,Jinan,China,4,4,1.0,15
+138,CVG,Cincinnati,United States,4,4,1.0,15
+139,LHW,Lanzhou,China,4,4,1.0,15
+140,SWA,Shantou,China,4,4,1.0,15
+141,SJW,Shijiazhuang,China,4,4,1.0,15
+142,ORY,Paris,France,4,4,1.0,15
+143,SYX,Sanya,China,4,4,1.0,15
+144,MRS,Marseille,France,4,4,1.0,15
+145,ESB,Ankara,Turkey,3,3,1.0,15
+146,ATH,Athens,Greece,3,3,1.0,15
+147,TRD,Trondheim,Norway,3,3,1.0,15
+148,BGO,Bergen,Norway,3,3,1.0,15
+149,BSL,Mulhouse,France,3,3,1.0,15
+150,NAS,Nassau,Bahamas,3,3,1.0,15
+151,RHO,Rhodos,Greece,3,3,1.0,15
+152,STL,St. Louis,United States,3,3,1.0,15
+153,CFU,Kerkyra/corfu,Greece,3,3,1.0,15
+154,IKT,Irkutsk,Russia,3,3,1.0,15
+155,FAO,Faro,Portugal,3,3,1.0,15
+156,ANU,Antigua,Antigua and Barbuda,3,3,1.0,15
+157,CTA,Catania,Italy,3,3,1.0,15
+158,IND,Indianapolis,United States,3,3,1.0,15
+159,DYG,Dayong,China,3,3,1.0,15
+160,TLS,Toulouse,France,3,3,1.0,15
+161,XNN,Xining,China,3,3,1.0,15
+162,CZX,Changzhou,China,3,3,1.0,15
+163,CJU,Cheju,South Korea,3,3,1.0,15
+164,FOC,Fuzhou,China,3,3,1.0,15
+165,YIW,Yiwu,China,3,3,1.0,15
+166,MXP,Milano,Italy,2,6,0.33,15
+167,ARN,Stockholm,Sweden,2,5,0.4,15
+168,SVO,Moscow,Russia,2,5,0.4,15
+169,KWI,Kuwait,Kuwait,2,2,1.0,15
+170,MSY,New Orleans,United States,2,2,1.0,15
+171,EDI,Edinburgh,United Kingdom,2,2,1.0,15
+172,DXB,Dubai,United Arab Emirates,2,2,1.0,15
+173,VKO,Moscow,Russia,2,2,1.0,15
+174,BLL,Billund,Denmark,2,2,1.0,15
+175,SJD,San Jose Del Cabo,Mexico,2,2,1.0,15
+176,KGS,Kos,Greece,2,2,1.0,15
+177,PBI,West Palm Beach,United States,2,2,1.0,15
+178,AUH,Abu Dhabi,United Arab Emirates,2,2,1.0,15
+179,YYZ,Toronto,Canada,2,2,1.0,15
+180,FNC,Funchal,Portugal,2,2,1.0,15
+181,KBP,Kiev,Ukraine,2,2,1.0,15
+182,NBE,Enfidha,Tunisia,2,2,1.0,15
+183,HRG,Hurghada,Egypt,2,2,1.0,15
+184,NAP,Naples,Italy,2,2,1.0,15
+185,HAJ,Hannover,Germany,2,2,1.0,15
+186,LYG,Lianyungang,China,2,2,1.0,15
+187,EVN,Yerevan,Armenia,2,2,1.0,15
+188,ROV,Rostov,Russia,2,2,1.0,15
+189,LJG,Lijiang,China,2,2,1.0,15
+190,YNZ,Yancheng,China,2,2,1.0,15
+191,NGO,Nagoya,Japan,2,2,1.0,15
+192,AER,Sochi,Russia,2,2,1.0,15
+193,BAV,Baotou,China,2,2,1.0,15
+194,MEM,Memphis,United States,2,2,1.0,15
+195,LYS,Lyon,France,2,2,1.0,15
+196,PTY,Panama City,Panama,1,1,1.0,15
+197,PRG,Prague,Czech Republic,1,1,1.0,15
+198,BOM,Mumbai,India,1,1,1.0,15
+199,PVR,Puerto Vallarta,Mexico,1,1,1.0,15
+200,AAL,Aalborg,Denmark,1,1,1.0,15
+201,TOS,Tromso,Norway,1,1,1.0,15
+202,BEG,Belgrade,Serbia,1,1,1.0,15
+203,MAH,Menorca,Spain,1,1,1.0,15
+204,PLS,Providenciales,Turks and Caicos Islands,1,1,1.0,15
+205,BDL,Windsor Locks,United States,1,1,1.0,15
+206,BNA,Nashville,United States,1,1,1.0,15
+207,MBJ,Montego Bay,Jamaica,1,1,1.0,15
+208,UVF,Hewandorra,Saint Lucia,1,1,1.0,15
+209,GWT,Westerland,Germany,1,1,1.0,15
+210,RSW,Fort Myers,United States,1,1,1.0,15
+211,EZE,Buenos Aires,Argentina,1,1,1.0,15
+212,TXN,Huangshan,China,1,1,1.0,15
+213,BHY,Beihai,China,1,1,1.0,15
+214,DIG,Shangri-La,China,1,1,1.0,15
+215,LZH,Liuzhou,China,1,1,1.0,15
+216,JHG,Jinghonggasa,China,1,1,1.0,15
+217,TAS,Tashkent,Uzbekistan,1,1,1.0,15
+218,LXA,Lhasa,China,1,1,1.0,15
+219,NNY,Nanyang,China,1,1,1.0,15
+220,YNJ,Yanji,China,1,1,1.0,15
+221,YTY,Yangzhou,China,1,1,1.0,15
+222,LYA,Luoyang,China,1,1,1.0,15

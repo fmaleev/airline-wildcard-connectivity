@@ -69,6 +69,50 @@ them, **~⅔ of that cost is recovered by sharing.**
 <sub>US and Star are proven optimal; \*oneworld/SkyTeam are best incumbents at a
 150 s cap — the cluster array (`sweep_array.slurm`) proves them.</sub>
 
+## Where integration is hardest — critical airports
+
+Solving an **ensemble** of 15 instances (Star / oneworld / SkyTeam × five hub
+counts) and recording how often each airport is an endpoint of an optimal
+universal route reveals the structural bottlenecks — and they're **not** the
+small airports:
+
+![Integration-critical airports](openflights/critical_map.png)
+
+The most integration-critical airports are major **single-carrier fortress hubs**
+— Boston, Chicago-O'Hare, SFO, JFK (US), Beijing, Tokyo-Narita, Guangzhou (Asia),
+Frankfurt (Europe) — each dominated by one carrier and unserved by the others, so
+they need a universal route in *almost every* configuration. The bottlenecks
+concentrate in the **US and East Asia** (single-flag-carrier markets); **Europe
+stays dim** because its hubs are served by many overlapping carriers.
+
+**Why?** It's carrier *coverage*, not airport size:
+
+![Drivers of criticality](openflights/criticality_drivers.png)
+
+Criticality correlates with how few carriers serve an airport
+(**r = −0.62**) and barely with airport size (**r = −0.21**). An open-skies
+agreement targeted at the low-coverage fortress hubs would cut integration cost
+the most.
+
+## Cost-aware integration: fewest routes ≠ cheapest
+
+The minimum *number* of universal routes is not the cheapest to operate.
+Minimizing **total distance** instead (great-circle km) on the Star Alliance /
+80-hub instance tells a different story:
+
+![Cost-aware tradeoff](openflights/distance_tradeoff.png)
+
+| Objective | Routes | Total km | Avg km/route |
+|---|---:|---:|---:|
+| minimize #routes | 57 | 144,252 | 2,531 |
+| minimize distance | 62 | 58,334 | 941 |
+
+Minimizing route *count* forces long intercontinental links (2,531 km average);
+optimizing *distance* uses short regional hops — **60% less total distance for
+just 5 more routes.** A cost-conscious planner should optimize distance, not
+count. (Same connectivity engine, distance objective; min-distance is a strong
+best-incumbent upper bound.)
+
 ---
 
 ## Reproduce
@@ -119,6 +163,9 @@ openflights/
   sweep.py                  local scaling sweep -> results.csv
   sweep_one.py + sweep_array.slurm + aggregate.py   cluster array sweep
   compare_alliances.py      US vs alliances -> alliance_compare.png
+  critical_airports.py      ensemble -> integration-critical airports + critical_map.png
+  criticality_drivers.py    why critical? coverage vs size -> criticality_drivers.png
+  distance_analysis.py      cost-aware: fewest routes vs cheapest -> distance_tradeoff.png
   plot_scaling.py           scaling + value-of-sharing figure -> scaling.png
   map_us.py                 poster route map -> us_map.png
   run_all.sh                one-command end-to-end reproducer
